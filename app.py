@@ -7,7 +7,7 @@ def add(a, b):
 # Unit tests
 class TestMathOperations(unittest.TestCase):
     def test_add_positive_numbers(self):
-        self.assertEqual(add(2, 3), 5)
+        self.assertEqual(add(3, 3), 6)
 
     def test_add_negative_numbers(self):
         self.assertEqual(add(-1, -4), -5)
